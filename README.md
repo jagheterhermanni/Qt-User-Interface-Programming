@@ -94,10 +94,17 @@ The program also has digital clock on the top-right, and when clicked, a separat
 
 The analog clock was created with openGL.
 
+Check the project folder [**HERE**][exercise4].
+
 ## Final Project | Lopputyö
 **Week 6 | 30.11. - 6.12.2026**
 
-**this part is under documentation, and so are all the following exercises, except the final project, which is not yet started!**
+Check the separate [**documentation**][tasked-doc] of this final project.
+
+For the final project, I chose to create To-Do app which can track users tasks in lists, and user can check them done, rename them, delete them, and make multiple lists for different kinds of tasks.  
+I named the project **Tasked**.
+
+You can find the final project [**HERE**][tasked].
 
 ---
 [Essee.pdf]: https://github.com/jagheterhermanni/Qt-User-Inteface-Programming/blob/main/Essee%20-%20Ville%20Hautanen.pdf
@@ -111,3 +118,5 @@ The analog clock was created with openGL.
 [exercise4]: https://github.com/jagheterhermanni/Qt-User-Inteface-Programming/tree/main/Projektit/harjoitus4-monitoimisovellus
 
 [tasked]: https://github.com/jagheterhermanni/Qt-User-Inteface-Programming/tree/main/Projektit/Tasked
+
+[tasked-doc]: https://github.com/jagheterhermanni/Qt-User-Inteface-Programming/blob/main/Project%20(Tasked)%20Documentation%20-%20English.pdf
